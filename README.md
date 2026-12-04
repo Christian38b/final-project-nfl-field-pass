@@ -1,6 +1,6 @@
 //# final-project-NFL-field-pass
 // By: Christian Fox 12/4/2026
-// Made for NFL fans that want a clear and straight forward way for getting a field pass.
+// Made for NFL fans that want a clear and straight forward way for getting a field pass. (Does not include family or friends of coaches or players or the media crews}
 // Course tops included are: Repetition structures, Decisions and input
 validation and data imput, and expressions. 
 // The topics I chose work together because the three course topics allow the program to collect applicant information, determine eligibility, and repeat the process for multiple applicants.
